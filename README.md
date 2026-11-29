@@ -1,5 +1,3 @@
-## Hi there 👋 I am Gayathri Gundeti
-
 # Hi there 👋 I'm Gayathri Gundeti
 
 <h3>🚀 Frontend Developer | Aspiring Full Stack Developer</h3>
