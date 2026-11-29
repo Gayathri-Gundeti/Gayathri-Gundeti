@@ -1,51 +1,140 @@
 ## Hi there 👋 I am Gayathri Gundeti
-I'm a passionate MERN stack developer with a strong foundation in building dynamic and responsive web applications. I recently completed a 6-month training program at Naresh IT, Hyderabad, where I honed my skills in MongoDB, Express.js, React, and Node.js 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gayathri-gundeti&label=Profile%20views&color=0e75b6&style=flat" alt="gayathri-gundeti" /> </p>
-<h2>About me</h2>
-- I’m a aspiring MERN stack developer<br>
-- Completed MERN stack development course at Naresh IT, Hyderabad.<br>
-- I am a highly motivated and passionate fresher with hands-on experience in building web applications using the MERN (MongoDB, Express.js, React.js, Node.js) stack. <br>
-- Email: gundetigayathri0502@gmail.com
-<h2>Skills</h2>
-  <ol type="a" >
-  <li>
-    <b>Frontend Technologies</b>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>Bootstrap</li>
-      <li>jQuery</li>
-      <li>React</li>
-    </ul>
-  </li>
-    <li>
-      <b>Backend Technologies</b>
-          <ul>
-      <li>Nodejs</li>
-      <li>ExpressJs</li>
-    </ul>
-    </li>
-     <li>
-      <b>Database</b>
-          <ul>
-      <li>MongoDB</li>
-    </ul>
-    </li>
-</ol>
-<h2>Social Profile</h2>
-<a href="https://www.linkedin.com/in/gayathri-gundeti-9010b3224?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BwFgCus9uTv%2BTFwH4t4zkEw%3D%3D">Linkedin</a>
 
-<h2>Projects</h2>
-<h3>Netflix Clone</h3>
-<p>Developed a streaming platform simulation using React and the TMDB API. Username=John, Password=john_123
-  <a href="https://gayathri-gundeti-df0a77.netlify.app/">webURL</a</p>
-<h3>Recipe Guide</h3>
-<p>Built a full-stack recipe application with user authentication and recipe management.
+# Hi there 👋 I'm Gayathri Gundeti
 
-Designed and implemented a user-friendly interface using React.js, allowing users to search for and view recipes by category.<a href="https://recipeguide-by-gayathri.netlify.app/">webURL</a></p>
+<h3>🚀 Frontend Developer | Aspiring Full Stack Developer</h3>
 
+<p>
+I'm a passionate Frontend Developer with 2 years of professional experience in building responsive and dynamic web applications using React.js and JavaScript. I have hands-on experience working with backend technologies like Node.js, Express.js, MongoDB, and MySQL.
+</p>
 
+<p>
+Currently, I'm expanding my backend development skills and working towards becoming a Full Stack Developer. I enjoy learning new technologies and building complete web applications from frontend to backend.
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=gayathri-gundeti&label=Profile%20views&color=0e75b6&style=flat" alt="gayathri-gundeti" />
+</p>
+
+<h2>👩‍💻 About Me</h2>
+
+<ul>
+  <li>💼 2 years of professional experience in Frontend Development.</li>
+  <li>🌱 Currently learning and working towards becoming a Full Stack Developer.</li>
+  <li>🎓 Completed 6 months of Full Stack Development training at Naresh i Technologies, Hyderabad.</li>
+  <li>💻 Hands-on experience in React.js, JavaScript, Node.js, and Express.js.</li>
+  <li>🔐 Experience with JWT authentication and authorization.</li>
+  <li>⚡ Worked with Socket.IO, WebSockets, and real-time communication.</li>
+  <li>💳 Experience integrating Razorpay payment gateway.</li>
+  <li>☁️ Familiar with Cloudinary, Nginx, and application deployment.</li>
+</ul>
+
+<p>📧 <b>Email:</b> gundetigayathri0502@gmail.com</p>
+
+<h2>🛠️ Technical Skills</h2>
+
+<h3>Frontend Technologies</h3>
+<ul>
+  <li>HTML5</li>
+  <li>CSS3</li>
+  <li>JavaScript</li>
+  <li>Bootstrap</li>
+  <li>jQuery</li>
+  <li>React.js</li>
+  <li>Axios</li>
+</ul>
+
+<h3>Backend Technologies</h3>
+<ul>
+  <li>Node.js</li>
+  <li>Express.js</li>
+  <li>RESTful APIs</li>
+  <li>JWT Authentication</li>
+  <li>Socket.IO</li>
+  <li>WebSockets</li>
+</ul>
+
+<h3>Databases</h3>
+<ul>
+  <li>MongoDB</li>
+  <li>Mongoose</li>
+  <li>MySQL</li>
+</ul>
+
+<h3>Tools & Technologies</h3>
+<ul>
+  <li>Git & GitHub</li>
+  <li>Postman</li>
+  <li>VS Code</li>
+  <li>Cloudinary</li>
+  <li>Razorpay</li>
+  <li>Nginx</li>
+</ul>
+
+<h2>💼 Professional Experience</h2>
+
+<h3>Frontend Developer | 2 Years Experience</h3>
+
+<ul>
+  <li>Developed responsive and dynamic web applications using React.js.</li>
+  <li>Built reusable UI components and integrated REST APIs.</li>
+  <li>Worked on real-world client projects and application features.</li>
+  <li>Collaborated on full-stack application development.</li>
+  <li>Gained practical exposure to backend development and third-party integrations.</li>
+</ul>
+
+<h2>🚀 Projects</h2>
+
+<h3>1. Listenaura – Emotional Support Platform</h3>
+<ul>
+  <li>Worked on a platform connecting users with certified listeners.</li>
+  <li>Developed frontend features for user and listener applications.</li>
+  <li>Implemented features related to listener subscriptions and booking.</li>
+  <li>Worked with chat, voice, and in-person support workflows.</li>
+</ul>
+
+<h3>2. Gomak – Admin Panel</h3>
+<ul>
+  <li>Worked on the development of an administrative dashboard.</li>
+  <li>Developed and maintained frontend components.</li>
+  <li>Worked on admin-side application features and interface development.</li>
+</ul>
+
+<h3>3. ChatZone – Real-Time Chat Application</h3>
+<ul>
+  <li>Developed a full-stack real-time messaging application.</li>
+  <li>Built using React.js, Node.js, Express.js, Socket.IO, and MongoDB.</li>
+  <li>Implemented private and group conversations.</li>
+  <li>Added group creation, member management, and messaging features.</li>
+  <li>Implemented JWT authentication and message read status.</li>
+</ul>
+
+<h3>4. Tours & Travel – Travel Management Application</h3>
+<ul>
+  <li>Developed a full-stack travel application using React.js, Node.js, Express.js, and MySQL.</li>
+  <li>Implemented user authentication and authorization.</li>
+  <li>Added travel categories, destination search, and filtering.</li>
+  <li>Implemented favorites, reviews, and booking functionalities.</li>
+  <li>Used REST APIs for frontend and backend communication.</li>
+</ul>
+
+<h2>🌐 Connect With Me</h2>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/gayathri-gundeti-9010b3224" target="_blank">
+    LinkedIn
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/Gayathri-Gundeti" target="_blank">
+    GitHub
+  </a>
+</p>
+
+<hr>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
 
 
   
