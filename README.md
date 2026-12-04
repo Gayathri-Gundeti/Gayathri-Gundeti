@@ -1,13 +1,13 @@
 # Hi there 👋 I'm Gayathri Gundeti
 
-<h3>🚀 Frontend Developer | Aspiring Full Stack Developer</h3>
+<h3>🚀 Full Stack Developer | React.js | Node.js | MERN Stack</h3>
 
 <p>
-I'm a passionate Frontend Developer with 2 years of professional experience in building responsive and dynamic web applications using React.js and JavaScript. I have hands-on experience working with backend technologies like Node.js, Express.js, MongoDB, and MySQL.
+I'm a Full Stack Developer with 2 years of professional experience in frontend development and hands-on experience building full-stack web applications using React.js, JavaScript, Node.js, Express.js, MongoDB, and MySQL.
 </p>
 
 <p>
-Currently, I'm expanding my backend development skills and working towards becoming a Full Stack Developer. I enjoy learning new technologies and building complete web applications from frontend to backend.
+I specialize in building dynamic user interfaces, developing RESTful APIs, integrating databases, and implementing real-time application features. I enjoy solving problems, developing scalable web applications, and working across both frontend and backend technologies.
 </p>
 
 <p align="left">
