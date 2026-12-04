@@ -106,6 +106,11 @@ Currently, I'm expanding my backend development skills and working towards becom
   <li>Added group creation, member management, and messaging features.</li>
   <li>Implemented JWT authentication and message read status.</li>
 </ul>
+<p>
+  <b>GitHub Repositories:</b><br/>
+  🔹 <a href="https://github.com/Gayathri-Gundeti/chat-zone-FE">Frontend (React.js)</a><br/>
+  🔹 <a href="https://github.com/Gayathri-Gundeti/chat-zone-BE-mongodb-">Backend (Node.js,Express.js & MongoDB)</a>
+</p>
 
 <h3>4. Tours & Travel – Travel Management Application</h3>
 <ul>
@@ -115,6 +120,11 @@ Currently, I'm expanding my backend development skills and working towards becom
   <li>Implemented favorites, reviews, and booking functionalities.</li>
   <li>Used REST APIs for frontend and backend communication.</li>
 </ul>
+<p>
+  <b>GitHub Repositories:</b><br/>
+  🔹 <a href="https://github.com/Gayathri-Gundeti/tours-and-travel-FE">Frontend (React.js)</a><br/>
+  🔹 <a href="https://github.com/Gayathri-Gundeti/tours-and-travel-BE-mysql-">Backend (Node.js,Express.js & MySQL)</a>
+</p>
 
 <h2>🌐 Connect With Me</h2>
 
