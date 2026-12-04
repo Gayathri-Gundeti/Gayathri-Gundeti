@@ -16,16 +16,20 @@ I specialize in building dynamic user interfaces, developing RESTful APIs, integ
 
 <h2>👩‍💻 About Me</h2>
 
+
 <ul>
   <li>💼 2 years of professional experience in Frontend Development.</li>
-  <li>🌱 Currently learning and working towards becoming a Full Stack Developer.</li>
+  <li>🚀 Hands-on experience in Full Stack Web Development using the MERN stack.</li>
   <li>🎓 Completed 6 months of Full Stack Development training at Naresh i Technologies, Hyderabad.</li>
-  <li>💻 Hands-on experience in React.js, JavaScript, Node.js, and Express.js.</li>
-  <li>🔐 Experience with JWT authentication and authorization.</li>
-  <li>⚡ Worked with Socket.IO, WebSockets, and real-time communication.</li>
-  <li>💳 Experience integrating Razorpay payment gateway.</li>
-  <li>☁️ Familiar with Cloudinary, Nginx, and application deployment.</li>
+  <li>💻 Experienced in React.js, JavaScript, Node.js, and Express.js.</li>
+  <li>🗄️ Hands-on experience with MongoDB, Mongoose, and MySQL.</li>
+  <li>🔐 Implemented JWT authentication and authorization.</li>
+  <li>⚡ Developed real-time features using Socket.IO and WebSockets.</li>
+  <li>💳 Integrated Razorpay payment gateway for payment processing.</li>
+  <li>☁️ Worked with Firebase, Cloudinary, Nginx, and application deployment.</li>
+  <li>🛠️ Experienced in developing RESTful APIs and integrating frontend with backend services.</li>
 </ul>
+
 
 <p>📧 <b>Email:</b> gundetigayathri0502@gmail.com</p>
 
